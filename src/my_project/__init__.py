@@ -1,2 +1,7 @@
+
+import requests
+
+
 def main() -> None:
-    print("Hello from Perth!")
+    response = requests.get("https://example.com", timeout=10)
+    print("Status code:", response.status_code)
